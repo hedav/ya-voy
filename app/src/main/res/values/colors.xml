@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="yv_bg">#FBF6EE</color>
+    <color name="yv_icon_bg">#7D9D84</color>
+    <color name="yv_icon_dot">#F2A98A</color>
+    <color name="yv_notif">#5E7F68</color>
+</resources>

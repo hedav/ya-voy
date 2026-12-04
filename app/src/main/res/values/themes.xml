@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema de la plataforma (sin la librería Material de vistas): la UI es 100 % Compose. -->
+    <style name="Theme.YaVoy" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/yv_bg</item>
+        <item name="android:colorAccent">@color/yv_notif</item>
+    </style>
+</resources>
